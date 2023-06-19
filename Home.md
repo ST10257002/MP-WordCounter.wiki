@@ -10,9 +10,9 @@ The **WordCounter™** application is able to parse the total number of words wi
 
 Additionally, several other niche (but still important) statistics are calculated:
 
-- :de: List most popularly used words in the text :small_orange_diamond: 
-- :de: Calculate the average length of words in the text :small_orange_diamond: 
-- :us: Unique words in the text :small_blue_diamond:
+- List most popularly used words in the text :small_orange_diamond: 
+- Calculate the average length of words in the text :small_orange_diamond: 
+- Unique words in the text :small_blue_diamond:
 
 ### Sentences and document statistics
 
@@ -38,23 +38,23 @@ Java has no pre-defined list of symbols, as technically, all ASCII characters ar
 
 The **WordCounter™** application is able to calculate human cognition statistics.
 
-- Human reading time :small_blue_diamond:
-- Human verbal reading time :small_blue_diamond:
-- Human handwriting time :small_blue_diamond:
+- Time to read and speak text :small_blue_diamond:
+- Time to physically handwrite the text :small_blue_diamond:
+- Overall text complexity :small_orange_diamond:
 
-#### Time to read
+### Time to interpret
 
-The average reading speed calculation was sourced from the [infusion](infusion.media/content-marketing/how-to-calculate-reading-time/) website.
+:package: [Infusion article on reading time](infusion.media/content-marketing/how-to-calculate-reading-time/)
 
 1. Calculate the total word count
 2. Divide that number by the desired words per-minute.
 3. Times the decimal points by 0.60 to calculate seconds.
 
-_example:_
+**Example**
 
-783 words + 200 wpm = 3.915 (3min) <br>
-**seconds:** 0.915 × 0.60 = 0.549 (54sec) <br>
-**result:** 3min 54sec
+> 783 words + 200 wpm = 3.915 (3min) <br>
+> **seconds:** 0.915 × 0.60 = 0.549 (54sec) <br>
+> **result:** 3min 54sec
 
 ### Calculate complexity
 
