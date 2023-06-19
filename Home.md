@@ -47,7 +47,7 @@ The **WordCounter™** application is able to calculate human cognition statisti
 The average reading speed calculation was sourced from the [infusion](infusion.media/content-marketing/how-to-calculate-reading-time/) website.
 
 1. Calculate the total word count
-2. Divide that number by the desired words per-minute.[^1]
+2. Divide that number by the desired words per-minute.
 3. Times the decimal points by 0.60 to calculate seconds.
 
 _Example:_
@@ -61,7 +61,3 @@ _Example:_
 Calculation for the reading level of the text.
 
 ## Individual occurrences of characters
-
-***
-
-[^1]: The average reading speed ranges from 180wpm to 230wpm.
