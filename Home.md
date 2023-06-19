@@ -2,7 +2,7 @@
 
 ## Total counts within the text
 
-### Symbols
+### Symbols (+punctuation)
 
 The **WordCounter** application is able to parse the total number of symbols within your text.
 
