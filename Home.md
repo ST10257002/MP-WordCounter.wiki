@@ -49,11 +49,3 @@ The **WordCounter™** application is able to calculate human cognition statisti
 Calculation for the reading level of the text.
 
 ## Individual occurrences of characters
-
-# Help (FAQ)
-
-**Q: What does always on top mean?**
-
-If this option is active, the main program window will be pinned above all other apps. The window will remain at the front of your screen even if you click outside of it or working in another program. This feature is designed for those who want to be more efficient while multitasking.
-
-The default startup state of this property can be configured in settings.
