@@ -50,7 +50,7 @@ The average reading speed calculation was sourced from the [infusion](infusion.m
 2. Divide that number by the desired words per-minute.
 3. Times the decimal points by 0.60 to calculate seconds.
 
-_Example:_
+_example:_
 
 783 words + 200 wpm = 3.915 (3min) <br>
 **seconds:** 0.915 × 0.60 = 0.549 (54sec) <br>
