@@ -42,12 +42,12 @@ The **WordCounter™** application is able to calculate human cognition statisti
 - Human verbal reading time :small_blue_diamond:
 - Human handwriting time :small_blue_diamond:
 
-**1. Time to read**
+#### Time to read
 
-The average reading speed and its calculations were sourced from the [infusion](infusion.media/content-marketing/how-to-calculate-reading-time/) website.
+The average reading speed calculation was sourced from the [infusion](infusion.media/content-marketing/how-to-calculate-reading-time/) website.
 
 1. Calculate the total word count
-2. Divide that number by the desired words per-minute.
+2. Divide that number by the desired words per-minute.[^1]
 3. Times the decimal points by 0.60 to calculate seconds.
 
 _Example:_
@@ -64,4 +64,4 @@ Calculation for the reading level of the text.
 
 ***
 
-[^1]: Text
+[^1]: The average reading speed ranges from 180wpm to 230wpm.
