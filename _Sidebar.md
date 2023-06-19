@@ -1,3 +1,3 @@
 **Feature symbols** <br>
-> :small_orange_diamond: In-development <br>
-> :small_blue_diamond: Functional
+:small_orange_diamond: In-development [:de:] <br>
+:small_blue_diamond: Functional [:us:]
