@@ -34,18 +34,34 @@ Java has no pre-defined list of symbols, as technically, all ASCII characters ar
 
 [View the full list of defined symbols and punctuation marks](https://github.com/ST10257002/MP-WordCounter/wiki/List-of-symbols)
 
-### Human cognition statistics
+## Human cognition statistics
 
 The **WordCounter™** application is able to calculate human cognition statistics.
-
-#### Calculate time to do an action
 
 - Human reading time :small_blue_diamond:
 - Human verbal reading time :small_blue_diamond:
 - Human handwriting time :small_blue_diamond:
 
-#### Calculate complexity
+**1. Time to read**
+
+The average reading speed and its calculations were sourced from the [infusion](infusion.media/content-marketing/how-to-calculate-reading-time/) website.
+
+1. Calculate the total word count
+2. Divide that number by the desired words per-minute.
+3. Times the decimal points by 0.60 to calculate seconds.
+
+_Example:_
+
+783 words + 200 wpm = 3.915 (3min) <br>
+**seconds:** 0.915 × 0.60 = 0.549 (54sec) <br>
+**result:** 3min 54sec
+
+### Calculate complexity
 
 Calculation for the reading level of the text.
 
 ## Individual occurrences of characters
+
+***
+
+[^1]: Text
