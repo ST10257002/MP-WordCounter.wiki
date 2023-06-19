@@ -96,7 +96,7 @@
 |   :white_check_mark:  | 125 | 175 |  7D | 01111101 |  }  | (curly brackets ; braces)        |
 |   :white_check_mark:  | 126 | 176 |  7E | 01111110 |  ~  | (tilde ; swung dash)             |
 | :white_square_button: | 127 | 177 |  7F | 01111111 |     |                                  |
-|   :white_check_mark:  | 128 | 200 |  80 | 10000000 |     |                                  |
+|   :white_check_mark:  | 128 | 200 |  80 | 10000000 |   €  |                                  |
 | :white_square_button: | 129 | 201 |  81 | 10000001 |     |                                  |
 | :white_square_button: | 130 | 202 |  82 | 10000010 |     |                                  |
 | :white_square_button: | 131 | 203 |  83 | 10000011 |     |                                  |
