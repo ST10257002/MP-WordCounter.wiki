@@ -95,7 +95,7 @@
 |   :white_check_mark:  | 124 | 174 |  7C | 01111100 |  \| | (vertical-bar ; vertical line)   |
 |   :white_check_mark:  | 125 | 175 |  7D | 01111101 |  }  | (curly brackets ; braces)        |
 |   :white_check_mark:  | 126 | 176 |  7E | 01111110 |  ~  | (tilde ; swung dash)             |
-| :white_square_button: | 127 | 177 |  7F | 01111111 |    |                                  |
+| :white_square_button: | 127 | 177 |  7F | 01111111 | DEL |                                  |
 |   :white_check_mark:  | 128 | 200 |  80 | 10000000 |  €  |                                  |
 | :white_square_button: | 129 | 201 |  81 | 10000001 |    |                                  |
 | :white_square_button: | 130 | 202 |  82 | 10000010 |    |                                  |
@@ -141,7 +141,7 @@
 | :white_square_button: | 170 | 252 |  AA | 10101010 |  ª  |                                  |
 | :white_square_button: | 171 | 253 |  AB | 10101011 |  «  |                                  |
 | :white_square_button: | 172 | 254 |  AC | 10101100 |  ¬  |                                  |
-| :white_square_button: | 173 | 255 |  AD | 10101101 |  ­  |                                  |
+| :white_square_button: | 173 | 255 |  AD | 10101101 |  ­   |                                  |
 |   :white_check_mark:  | 174 | 256 |  AE | 10101110 |  ®  |                                  |
 | :white_square_button: | 175 | 257 |  AF | 10101111 |  ¯  |                                  |
 |   :white_check_mark:  | 176 | 260 |  B0 | 10110000 |  °  |                                  |
