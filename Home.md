@@ -15,9 +15,9 @@ The **WordCounter™** application is able to parse the total number of words wi
 
 Additionally, several other niche (but still important) statistics are calculated:
 
-- List most popularly used words in the text :small_orange_diamond: 
-- Calculate the average length of the words in the text :small_orange_diamond: 
-- Unique words in the text :small_blue_diamond:
+- :de: List most popularly used words in the text :small_orange_diamond: 
+- :de: Calculate the average length of the words in the text :small_orange_diamond: 
+- :us: Unique words in the text :small_blue_diamond:
 
 ### Symbols (+punctuation)
 
