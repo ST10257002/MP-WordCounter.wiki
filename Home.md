@@ -60,4 +60,4 @@ The **WordCounter™** application is able to calculate human cognition statisti
 
 Calculation for the reading level of the text.
 
-## Individual occurrences of characters
+## Individual occurrences
