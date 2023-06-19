@@ -1,10 +1,5 @@
 # Features
 
-- Text statistics output.
-    - [x] Total size
-    - [x] Word Total
-    - [x] 
-
 ## Total counts within the text
 
 ### Length
